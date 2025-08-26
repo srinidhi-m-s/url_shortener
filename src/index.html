@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logging Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+    }
+    .controls {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    button {
+      margin: 0 5px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: #007bff;
+      color: white;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background: #007bff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Logging Dashboard</h1>
+
+  <div class="controls">
+    <button onclick="alert('Filter not implemented yet')">Filter Logs</button>
+    <button onclick="alert('Clear logs not implemented yet')">Clear Logs</button>
+    <button onclick="alert('Export not implemented yet')">Export Logs</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Timestamp</th>
+        <th>Level</th>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Sample static rows (later will come from backend) -->
+      <tr>
+        <td>2025-08-26 14:40:00</td>
+        <td>INFO</td>
+        <td>Server started successfully</td>
+      </tr>
+      <tr>
+        <td>2025-08-26 14:42:15</td>
+        <td>ERROR</td>
+        <td>Database connection failed</td>
+      </tr>
+      <tr>
+        <td>2025-08-26 14:45:30</td>
+        <td>WARN</td>
+        <td>High memory usage detected</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
